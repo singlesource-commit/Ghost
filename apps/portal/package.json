@@ -128,6 +128,6 @@
     "vite": "5.4.20",
     "vite-plugin-css-injected-by-js": "3.5.2",
     "vite-plugin-svgr": "3.3.0",
-    "vitest": "3.2.4"
+    "vitest": "4.1.0"
   }
 }
